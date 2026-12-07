@@ -1,0 +1,23 @@
+{
+  "entities": {
+    "Räume": {
+      "placeholders_set": 7,
+      "defaults_keys": [],
+      "computed_keys": [],
+      "reason": "Raum-Stammdaten ohne Datumspaar oder Verknüpfung, daher keine Formeln; letzte_reinigung wird vom Schließsystem gefüllt und bekommt keinen Standardwert."
+    },
+    "Buchungen": {
+      "placeholders_set": 11,
+      "defaults_keys": [
+        "beginn",
+        "zahlungsstatus",
+        "buchungsstatus"
+      ],
+      "computed_keys": [
+        "mietdauer_stunden",
+        "_buchung_dauer_stunden"
+      ],
+      "reason": "Mietdauer is the hour difference between beginn and ende, and Mietpreis is that duration times the room's stundensatz via applookup."
+    }
+  }
+}

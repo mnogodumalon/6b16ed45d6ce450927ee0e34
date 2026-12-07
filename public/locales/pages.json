@@ -1,0 +1,24 @@
+{
+  "pages": {
+    "en": {
+      "Als Nächstes: {0} im Raum {1}, {2}.": "Next: {0} in room {1}, {2}.",
+      "Anstehend bestätigt": "Upcoming Confirmed",
+      "Anstehend bestätigt, je Raum": "Upcoming Confirmed, by Room",
+      "Belegt ab {0}": "Occupied from {0}",
+      "Bestätigen": "Confirm",
+      "Keine Buchungen in dieser Ansicht.": "No bookings in this view.",
+      "Keine anstehende Buchung": "No Upcoming Booking",
+      "Keine offenen Anfragen — alle Räume sind frei.": "No pending requests — all rooms are available.",
+      "Neue Anfragen": "New Requests",
+      "Neue Buchung": "New Booking",
+      "Nächste Buchung: {0}, {1}": "Next Booking: {0}, {1}",
+      "Offen": "Pending",
+      "Raumanzeige": "Room Display",
+      "Zahlung offen": "Payment Pending",
+      "Zahlung offen oder fehlgeschlagen": "Payment Pending or Failed",
+      "{0} {1} auf Bestätigung.": "{0} {1} awaiting confirmation.",
+      "✓ Bestätigen": "✓ Confirm"
+    }
+  },
+  "v": 1
+}
